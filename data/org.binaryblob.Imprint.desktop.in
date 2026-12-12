@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=imprint
+Exec=org.binaryblob.Imprint
+Icon=org.binaryblob.Imprint
+Terminal=false
+Type=Application
+Categories=Utility;
+Keywords=GTK;
+StartupNotify=true
+DBusActivatable=true

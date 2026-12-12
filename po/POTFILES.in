@@ -1,0 +1,8 @@
+# List of source files containing translatable strings.
+# Please keep this file sorted alphabetically.
+data/org.binaryblob.Imprint.desktop.in
+data/org.binaryblob.Imprint.metainfo.xml.in
+data/org.binaryblob.Imprint.gschema.xml
+src/main.js
+src/window.js
+src/window.ui
